@@ -1,0 +1,8 @@
+semver-bump
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+dist/
